@@ -1,0 +1,6 @@
+{
+  "name": "ClauseLedger — Policy & Contract Q&A",
+  "description": "Citation-grounded legal and compliance document Q&A with anti-hallucination verification and a 15-question RAG evaluation benchmark.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
